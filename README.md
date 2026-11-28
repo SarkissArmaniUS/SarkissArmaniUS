@@ -84,15 +84,6 @@ Driven by Test-Driven Development (TDD) and a strict QA mindset, I ensure that r
 
 ---
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=SarkissArmaniUS&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarkissArmaniUS&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 📫 Let's work together
 
 Have a project or a role in mind? **[Email me](mailto:sarkissarm@gmail.com)**, message me on **[Telegram](https://t.me/sarkissarm)** or connect on **[LinkedIn](https://www.linkedin.com/in/armanius)**.
