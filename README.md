@@ -37,7 +37,7 @@ Driven by Test-Driven Development (TDD) and a strict QA mindset, I ensure that r
 
 **Backend & Databases**
 <br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mysql,mongodb,nginx" />
+<img src="https://skillicons.dev/icons?i=python,nodejs,express,nestjs,mysql,mongodb,nginx" />
 
 **Tools, Design & DevOps**
 <br>
