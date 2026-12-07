@@ -2,6 +2,9 @@
 
 **Full-Stack Software Engineer (Next.js · TypeScript · Node.js · AI Systems · Test Automation)**
 
+# Arman Sarkisian
+
+**Full-Stack Developer (Next.js, TypeScript, Node.js) · Test Automation**
 
 I build full-stack web applications and production-ready AI features using Next.js, TypeScript, and Node.js. My focus is on clean architecture, reliable backend logic (atomic transactions, secure payments, rate limiting), and fast, responsive interfaces. I cover critical user flows with end-to-end tests to ensure production stability.
 
