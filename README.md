@@ -1,89 +1,55 @@
-<h1 align="center">Hi, I'm Arman Sarkisian 👋</h1>
+# Arman Sarkisian
 
-<p align="center">
-  <b>Full Stack / AI-Assisted Full-Stack Developer · Digital Craftsman</b><br>
-  Shipping polished, high-performance web interfaces with Next.js & React.<br>
-  📍 Poltava, Ukraine · Open to: <i>Remote · Hybrid · Relocation</i>
-</p>
+**Full-Stack Software Engineer (Next.js · TypeScript · Node.js · AI Systems · Test Automation)**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/armanius"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:sarkissarm@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://t.me/sarkissarm"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
-  <!-- Add when you have it: <a href="https://yourwebsite.dev"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white"></a> -->
-</p>
+
+I build full-stack web applications and production-ready AI features using Next.js, TypeScript, and Node.js. My focus is on clean architecture, reliable backend logic (atomic transactions, secure payments, rate limiting), and fast, responsive interfaces. I cover critical user flows with end-to-end tests to ensure production stability.
+
+📍 Poltava, Ukraine · Open to: Remote (US/EU) · Relocation
+
+[LinkedIn](https://www.linkedin.com/in/armanius) · [Email](mailto:sarkissarm@gmail.com)
 
 ---
 
-## 🚀 About me
+## How I work with AI
 
-As an AI-Augmented Full-Stack Engineer and QA-Minded Developer, I bridge complex software engineering, disciplined quality assurance, and creative technology. I specialize in leveraging advanced AI engineering workflows (Cursor, Claude Code) to ship products significantly faster, without ever skipping logical validation, robust architecture, or system performance.
-Driven by Test-Driven Development (TDD) and a strict QA mindset, I ensure that rapid delivery coexists with rock-solid production standards. Whether it's optimizing Core Web Vitals, engineering scalable backend architectures, writing comprehensive automated tests, or occasionally blending in 3D visualization as a high-end digital craftsman — my ultimate focus is always on delivering predictable, maintainable, and high-performance software.
+I own the architecture, data modeling, and final code. I use AI tools (Cursor, Claude) to accelerate boilerplate, explore edge cases, and draft tests.
 
-
-- ⚡ Optimizing **Core Web Vitals** (95+ Lighthouse on production work)
-- 🧪 Driving quality with **TDD** and strict manual code reviews
-- 🎨 Turning **Figma mockups** into pixel-perfect B2B / Fintech interfaces
-- 🧊 Building fluid **3D & animated** web experiences (Three.js, GSAP)
-- 🎓 B.Sc. Computer Science, Poltava Polytechnic
+I verify every output myself: I read the code, run automated tests, understand the underlying mechanics, and rewrite anything that conflicts with the system design. When building AI features into products, I treat them with strict engineering discipline—using structured schemas, deterministic routing, and evaluation harnesses to prevent hallucinations.
 
 ---
 
-## 🛠 Tech stack
+## Core Tech Stack
 
-**Frontend**
-<br>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux,sass,bootstrap,threejs,webpack" />
+<img src="https://skillicons.dev" />
 
-**Backend & Databases**
-<br>
-<img src="https://skillicons.dev/icons?i=python,nodejs,express,nestjs,mysql,mongodb,nginx" />
-
-**Tools, Design & DevOps**
-<br>
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,jest,figma,ps,blender,wordpress,aws,azure" />
-
-**AI-assisted workflow** <br> <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white"> <img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white"> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white">
+- **Frontend:** TypeScript, React, Next.js (App Router), Tailwind CSS, Framer Motion, GSAP
+- **Backend & DB:** Node.js, NestJS, Express, PostgreSQL (pgvector), MongoDB, Upstash Redis, Stripe
+- **AI & Testing:** LangGraph, LangChain, Vercel AI SDK, Gemini / OpenAI API, Zod, Playwright, Vitest
 
 ---
 
-## ⭐ Featured projects / Frontend & Backend / 🤖 AI
+## Featured Projects
 
-| | Project | What it does | Tech | Links |
-|---|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/SarkissArmaniUS/northline/main/docs/screenshots/home.png" width="80"> | **[Northline](https://github.com/SarkissArmaniUS/northline)** (full-stack e-commerce) | Production-style store with a polished UI: **Stripe Checkout** with a signed, idempotent webhook, atomic stock reservation, role-based admin panel (orders and products), and accounts with order history. | Next.js, TypeScript, Tailwind, Framer Motion, MongoDB, Stripe, Better Auth, Vitest | [Live](https://northline-store-ai.vercel.app) · [Code](https://github.com/SarkissArmaniUS/northline) |
-| + | **[Dental Clinic AI Assistant](https://github.com/SarkissArmaniUS/clinic-rag)** (RAG + agent) | Assistant that answers **only from the clinic's documents** (**pgvector** retrieval, similarity threshold, source citations, "I don't know" fallback). **LangGraph** agent books appointments via tool calling and an **atomic SQL function** (no double booking), with deterministic **emergency routing** before the LLM, plus access-key and rate-limit protection. Built as a reusable skeleton for domain assistants. | Next.js, TypeScript, Tailwind, LangGraph, LangChain, Vercel AI SDK, Gemini API, Supabase (pgvector), Upstash | [Live](https://clinic-rag-theta.vercel.app/) · [Code](https://github.com/SarkissArmaniUS/clinic-rag) |
-| + | **[DocParse AI](https://github.com/SarkissArmaniUS/doc-parse-ai))** (AI document parser) | Turns invoice and résumé PDFs into validated JSON/CSV. Typed output via Zod schemas, **arithmetic validation** that flags totals the model got wrong, an **eval harness** with per-field accuracy, model fallback on overload, and access-key + rate-limit protection. | Next.js, TypeScript, Tailwind, Vercel AI SDK, Zod, Gemini API, Upstash | [Live](https://doc-parse-ai.vercel.app/) · [Code](https://github.com/SarkissArmaniUS/doc-parse-ai) |
+| Preview | Project | Architecture & Key Features | Stack | Links |
+| :--- | :--- | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/SarkissArmaniUS/northline/main/docs/screenshots/home.png" width="100"> | **[Northline](https://github.com/SarkissArmaniUS/northline)**<br>*Full-Stack E-Commerce* | Production-grade store with **Stripe Checkout**, verified idempotent webhooks, atomic stock reservation via MongoDB transactions, and a role-protected admin panel. Covered by **16 Playwright E2E tests** (webhook security, race conditions, rate limiting) running in CI. | Next.js, TypeScript, MongoDB, Stripe, Better Auth, Playwright, Vitest | [Live Demo](https://northline-store-ai.vercel.app)<br>[Source Code](https://github.com/SarkissArmaniUS/northline) |
+| | **[Dental Clinic AI Assistant](https://github.com/SarkissArmaniUS/clinic-rag)**<br>*RAG + LangGraph Agent* | Domain-grounded assistant answering strictly from clinic documents (**pgvector** retrieval, similarity threshold, source citations). Uses **LangGraph** tool calling and an **atomic SQL function** to prevent double bookings, with deterministic emergency routing before the LLM and per-key rate limiting. | Next.js, TypeScript, LangGraph, LangChain, Vercel AI SDK, Supabase, Upstash | [Live Demo](https://clinic-rag-theta.vercel.app/)<br>[Source Code](https://github.com/SarkissArmaniUS/clinic-rag) |
+| | **[DocParse AI](https://github.com/SarkissArmaniUS/doc-parse-ai)**<br>*AI Document Parser* | Extracts structured JSON/CSV from invoice and résumé PDFs. Enforces typed outputs via **Zod**, runs **arithmetic validation** to catch LLM math errors, includes an **eval harness** for per-field accuracy, and handles model fallback on overload. | Next.js, TypeScript, Vercel AI SDK, Zod, Gemini API, Upstash | [Live Demo](https://doc-parse-ai.vercel.app/)<br>[Source Code](https://github.com/SarkissArmaniUS/doc-parse-ai) |
+| | **[Travel Agency](https://github.com/SarkissArmaniUS/Travel-Agency)**<br>*Motion & Performance UI* | High-performance landing page featuring a **GSAP ScrollTrigger** horizontal gallery, **Lenis** smooth scroll, parallax reveals, and a working contact API route (Resend) with full `prefers-reduced-motion` support. | Next.js, TypeScript, Tailwind, GSAP, Framer Motion, Lenis | [Live Demo](https://next-js-travel-agency.vercel.app)<br>[Source Code](https://github.com/SarkissArmaniUS/Travel-Agency) |
 
-> 📌 Client work may be under NDA, so more projects are pinned above.
+I test my own applications as part of building them, and I keep a separate test-automation portfolio:
 
----
+- **[Northline E2E](https://github.com/SarkissArmaniUS/northline/tree/main/e2e)**: 16 Playwright tests for signed Stripe webhooks, stock races, server-side pricing, and rate limiting. Runs in CI on every PR.
+- **[qa-playwright-saucedemo](https://github.com/SarkissArmaniUS/qa-playwright-saucedemo)**: UI test automation for a public demo store. Page Objects, shared auth session, 24 tests. [Report](https://sarkissarmanius.github.io/qa-playwright-saucedemo/)
+- **[qa-api-restful-booker](https://github.com/SarkissArmaniUS/qa-api-restful-booker)**: API tests with schema validation, auth checks, a test plan, and 5 documented bugs. [Report](https://sarkissarmanius.github.io/qa-api-restful-booker/)
 
-## ⭐🎬 Frontend & motion focus
-
-| | Project | What it does | Tech | Links |
-|---|---|---|---|---|
-| + | **[Animated Travel Agency Landing](https://github.com/SarkissArmaniUS/Travel-Agency)** | Motion-focused travel landing page: **GSAP ScrollTrigger** pinned horizontal gallery, **Lenis** smooth scroll, parallax and staggered reveals with **Framer Motion**, plus a working contact form (API route + Resend). Respects reduced-motion. | Next.js, TypeScript, Tailwind, GSAP, Framer Motion, Lenis, Resend | [Live](https://next-js-travel-agency.vercel.app) · [Code](https://github.com/SarkissArmaniUS/Travel-Agency) |
-| + | **[Modern UI/UX](https://github.com/SarkissArmaniUS/React_Modern_UI_UX)** | Production-style store with animated topographic UI, secure Stripe Checkout, atomic stock reservation, user accounts, and an admin panel. **97–100 PageSpeed**. | Next.js, TypeScript, Tailwind, Framer Motion, MongoDB, Stripe, Better Auth, Vitest | [Live](https://next-js-travel-agency.vercel.app/) · [Code](https://github.com/SarkissArmaniUS/Travel-Agency) |
-
-> 📌 Client work may be under NDA, so more projects are pinned above.
+> *Note: Commercial client projects are under NDA; the repositories above demonstrate my architecture, testing, and code standards.*
 
 ---
 
-## ⭐ QA
+## Testing
 
-| | Project | What it does | Tech | Links |
-|---|---|---|---|---|
-| + | **[qa-playwright-saucedemo](https://github.com/SarkissArmaniUS/qa-playwright-saucedemo)** | UI automation framework: Page Objects, shared auth session, 24 tests (login, sorting, cart, checkout) | Playwright, TypeScript | [Report](https://sarkissarmanius.github.io/qa-playwright-saucedemo/) · [Code](https://github.com/SarkissArmaniUS/qa-playwright-saucedemo) |
-| + | **[qa-api-restful-booker](https://github.com/SarkissArmaniUS/qa-api-restful-booker)** | API suite with schema validation, auth checks, test plan, test cases and 5 documented bugs | Playwright, Zod, Postman, Newman | [Report](https://sarkissarmanius.github.io/qa-api-restful-booker/) · [Code](https://github.com/SarkissArmaniUS/qa-api-restful-booker) |
-| + | **Northline E2E suite** (payments and auth) | 16 API and UI tests for the Northline store: signed Stripe webhook (invalid, replayed, amount mismatch, expired), race for the last pair in stock, server-side pricing, rate limiting, route protection. Isolated test database, runs in CI on every PR. | Playwright, TypeScript, MongoDB, Stripe | [CI](https://github.com/SarkissArmaniUS/northline/actions) · [Code](https://github.com/SarkissArmaniUS/northline/tree/main/e2e) |
+## Contact
 
-> 📌 Client work may be under NDA, so more projects are pinned above.
-
----
-
-## 📫 Let's work together
-
-Have a project or a role in mind? **[Email me](mailto:sarkissarm@gmail.com)**, message me on **[Telegram](https://t.me/sarkissarm)** or connect on **[LinkedIn](https://www.linkedin.com/in/armanius)**.
-
-<p align="center"><sub>Thanks for visiting ✨</sub></p>
+Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/armanius)**.
