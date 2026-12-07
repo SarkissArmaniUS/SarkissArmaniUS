@@ -1,10 +1,6 @@
 # Arman Sarkisian
 
-**Full-Stack Software Engineer (Next.js · TypeScript · Node.js · AI Systems · Test Automation)**
-
-# Arman Sarkisian
-
-**Full-Stack Developer (Next.js, TypeScript, Node.js) · Test Automation**
+**Full-Stack Software Engineer (Next.js · TypeScript · Node.js · AI Systems)**
 
 I build full-stack web applications and production-ready AI features using Next.js, TypeScript, and Node.js. My focus is on clean architecture, reliable backend logic (atomic transactions, secure payments, rate limiting), and fast, responsive interfaces. I cover critical user flows with end-to-end tests to ensure production stability.
 
@@ -41,17 +37,9 @@ I verify every output myself: I read the code, run automated tests, understand t
 | | **[DocParse AI](https://github.com/SarkissArmaniUS/doc-parse-ai)**<br>*AI Document Parser* | Extracts structured JSON/CSV from invoice and résumé PDFs. Enforces typed outputs via **Zod**, runs **arithmetic validation** to catch LLM math errors, includes an **eval harness** for per-field accuracy, and handles model fallback on overload. | Next.js, TypeScript, Vercel AI SDK, Zod, Gemini API, Upstash | [Live Demo](https://doc-parse-ai.vercel.app/)<br>[Source Code](https://github.com/SarkissArmaniUS/doc-parse-ai) |
 | | **[Travel Agency](https://github.com/SarkissArmaniUS/Travel-Agency)**<br>*Motion & Performance UI* | High-performance landing page featuring a **GSAP ScrollTrigger** horizontal gallery, **Lenis** smooth scroll, parallax reveals, and a working contact API route (Resend) with full `prefers-reduced-motion` support. | Next.js, TypeScript, Tailwind, GSAP, Framer Motion, Lenis | [Live Demo](https://next-js-travel-agency.vercel.app)<br>[Source Code](https://github.com/SarkissArmaniUS/Travel-Agency) |
 
-I test my own applications as part of building them, and I keep a separate test-automation portfolio:
-
-- **[Northline E2E](https://github.com/SarkissArmaniUS/northline/tree/main/e2e)**: 16 Playwright tests for signed Stripe webhooks, stock races, server-side pricing, and rate limiting. Runs in CI on every PR.
-- **[qa-playwright-saucedemo](https://github.com/SarkissArmaniUS/qa-playwright-saucedemo)**: UI test automation for a public demo store. Page Objects, shared auth session, 24 tests. [Report](https://sarkissarmanius.github.io/qa-playwright-saucedemo/)
-- **[qa-api-restful-booker](https://github.com/SarkissArmaniUS/qa-api-restful-booker)**: API tests with schema validation, auth checks, a test plan, and 5 documented bugs. [Report](https://sarkissarmanius.github.io/qa-api-restful-booker/)
-
 > *Note: Commercial client projects are under NDA; the repositories above demonstrate my architecture, testing, and code standards.*
 
 ---
-
-## Testing
 
 ## Contact
 
