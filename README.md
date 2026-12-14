@@ -157,7 +157,20 @@ Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.
  
 <sub>AWS: basic level</sub>
  
-**Tools & Process:** Git, GitHub, Postman, Jest, Figma, Notion, Obsidian, Agile, Scrum, Fintech SaaS Frameworks
+**Tools & Process**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" />
+  <img src="https://img.shields.io/badge/Obsidian-7C3AED?style=for-the-badge&logo=obsidian&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile-0052CC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scrum-009CDC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Fintech%20SaaS%20Frameworks-2E7D32?style=for-the-badge" />
+</p>
  
 **Fundamentals:** Web Application Security Basics, Data Structures & Algorithms, OOP, DBMS
  
