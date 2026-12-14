@@ -116,8 +116,7 @@ I test the parts where bugs cost money or trust: payments, concurrency, and AI o
 | Project | What is tested | Tools | Where |
 | :--- | :--- | :--- | :--- |
 | **[Atelier](https://github.com/SarkissArmaniUS/ecommerce-store)** | **162 unit tests**: pricing and sale rules (integer cents, date windows), catalog filters, order and stock logic, schema validation | Vitest | Runs in CI |
-|
-| **[Northline](https://github.com/SarkissArmaniUS/northline)** | **16 E2E tests**: webhook security, race conditions on stock reservation, rate limiting | Playwright, Vitest | Runs in CI |
+| **[Northline](https://github.com/SarkissArmaniUS/northline)** | **16 E2E tests**: webhook security, race conditions on stock reservation, rate limiting | Playwright, Vitest | Runs in CI|
 | **[DocParse AI](https://github.com/SarkissArmaniUS/doc-parse-ai)** | **Eval harness** measuring per-field accuracy of extracted data, arithmetic checks on LLM output | Zod, custom eval harness | On demand |
  
 ---
