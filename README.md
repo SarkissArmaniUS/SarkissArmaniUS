@@ -134,14 +134,14 @@ Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.
 
 <br>
 
-<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SarkissArmaniUS&theme=tokyonight&hide_border=true" />
+<!-- <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SarkissArmaniUS&theme=tokyonight&hide_border=true" /> -->
 
 <br>
 
-<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SarkissArmaniUS&theme=react-dark&hide_border=true&area=true" />
+<!-- <img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SarkissArmaniUS&theme=react-dark&hide_border=true&area=true" /> -->
 
 <br>
 
-<img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=SarkissArmaniUS&theme=onedark&no-frame=true&column=7" />
+<!-- <img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=SarkissArmaniUS&theme=onedark&no-frame=true&column=7" /> -->
 
 </div>
