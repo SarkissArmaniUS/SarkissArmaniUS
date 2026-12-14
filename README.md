@@ -81,6 +81,30 @@ I verify every output myself: I read the code, run automated tests, understand t
 
 Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/armanius)**.
 
+---
+
+## 📊 Stats
+
+<div align="center">
+
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=SarkissArmaniUS&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarkissArmaniUS&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+
+<br>
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=SarkissArmaniUS&theme=tokyonight&hide_border=true" />
+
+<br>
+
+<img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SarkissArmaniUS&theme=react-dark&hide_border=true&area=true" />
+
+<br>
+
+<img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=SarkissArmaniUS&theme=onedark&no-frame=true&column=7" />
+
+</div>
+
+
 
 ### second one
 # Arman Sarkisian
