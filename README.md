@@ -96,16 +96,27 @@ I verify every output myself: I read the code, run automated tests, understand t
 ---
 
 ## Featured Projects
-
+ 
 | Preview | Project | Architecture & Key Features | Stack | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/SarkissArmaniUS/northline/main/docs/screenshots/home.png" width="100"> | **[Northline](https://github.com/SarkissArmaniUS/northline)**<br>*Full-Stack E-Commerce* | Production-grade store with **Stripe Checkout**, verified idempotent webhooks, atomic stock reservation via MongoDB transactions, and a role-protected admin panel. Covered by **16 Playwright E2E tests** (webhook security, race conditions, rate limiting) running in CI. | Next.js, TypeScript, MongoDB, Stripe, Better Auth, Playwright, Vitest | [Live Demo](https://northline-store-ai.vercel.app)<br>[Source Code](https://github.com/SarkissArmaniUS/northline) |
+| <img src="https://raw.githubusercontent.com/SarkissArmaniUS/northline/main/docs/screenshots/home.png" width="100"> | **[Northline](https://github.com/SarkissArmaniUS/northline)**<br>*Full-Stack E-Commerce* | Production-grade store with **Stripe Checkout**, verified idempotent webhooks, atomic stock reservation via MongoDB transactions, and a role-protected admin panel. Covered by **16 E2E tests** (see [QA & Testing](#-qa--testing)). | Next.js, TypeScript, MongoDB, Stripe, Better Auth, Playwright, Vitest | [Live Demo](https://northline-store-ai.vercel.app)<br>[Source Code](https://github.com/SarkissArmaniUS/northline) |
 | | **[Dental Clinic AI Assistant](https://github.com/SarkissArmaniUS/clinic-rag)**<br>*RAG + LangGraph Agent* | Domain-grounded assistant answering strictly from clinic documents (**pgvector** retrieval, similarity threshold, source citations). Uses **LangGraph** tool calling and an **atomic SQL function** to prevent double bookings, with deterministic emergency routing before the LLM and per-key rate limiting. | Next.js, TypeScript, LangGraph, LangChain, Vercel AI SDK, Supabase, Upstash | [Live Demo](https://clinic-rag-theta.vercel.app/)<br>[Source Code](https://github.com/SarkissArmaniUS/clinic-rag) |
-| | **[DocParse AI](https://github.com/SarkissArmaniUS/doc-parse-ai)**<br>*AI Document Parser* | Extracts structured JSON/CSV from invoice and résumé PDFs. Enforces typed outputs via **Zod**, runs **arithmetic validation** to catch LLM math errors, includes an **eval harness** for per-field accuracy, and handles model fallback on overload. | Next.js, TypeScript, Vercel AI SDK, Zod, Gemini API, Upstash | [Live Demo](https://doc-parse-ai.vercel.app/)<br>[Source Code](https://github.com/SarkissArmaniUS/doc-parse-ai) |
+| | **[DocParse AI](https://github.com/SarkissArmaniUS/doc-parse-ai)**<br>*AI Document Parser* | Extracts structured JSON/CSV from invoice and résumé PDFs. Enforces typed outputs via **Zod**, runs **arithmetic validation** to catch LLM math errors, includes an **eval harness** for per-field accuracy, and handles model fallback on overload. Tests: [QA & Testing](https://github.com/SarkissArmaniUS/SarkissArmaniUS/blob/main/README.md#-qa--testing). | Next.js, TypeScript, Vercel AI SDK, Zod, Gemini API, Upstash | [Live Demo](https://doc-parse-ai.vercel.app/)<br>[Source Code](https://github.com/SarkissArmaniUS/doc-parse-ai) |
 | | **[Travel Agency](https://github.com/SarkissArmaniUS/Travel-Agency)**<br>*Motion & Performance UI* | High-performance landing page featuring a **GSAP ScrollTrigger** horizontal gallery, **Lenis** smooth scroll, parallax reveals, and a working contact API route (Resend) with full `prefers-reduced-motion` support. | Next.js, TypeScript, Tailwind, GSAP, Framer Motion, Lenis | [Live Demo](https://next-js-travel-agency.vercel.app)<br>[Source Code](https://github.com/SarkissArmaniUS/Travel-Agency) |
-
+ 
 > *Note: Commercial client projects are under NDA; the repositories above demonstrate my architecture, testing, and code standards.*
-
+ 
+---
+ 
+## 🧪 QA & Testing
+ 
+I test the parts where bugs cost money or trust: payments, concurrency, and AI output. Tests run automatically in CI.
+ 
+| Project | What is tested | Tools | Where |
+| :--- | :--- | :--- | :--- |
+| **[Northline](https://github.com/SarkissArmaniUS/northline)** | **16 E2E tests**: webhook security, race conditions on stock reservation, rate limiting | Playwright, Vitest | Runs in CI |
+| **[DocParse AI](https://github.com/SarkissArmaniUS/doc-parse-ai)** | **Eval harness** measuring per-field accuracy of extracted data, arithmetic checks on LLM output | Zod, custom eval harness | On demand |
+ 
 ---
 
 ## Contact
