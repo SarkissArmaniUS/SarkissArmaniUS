@@ -116,7 +116,7 @@ Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&theme=dark&perline=12,html5,css3" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,html,css&theme=dark&perline=12" alt="Frontend" />
 
 <p>
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
