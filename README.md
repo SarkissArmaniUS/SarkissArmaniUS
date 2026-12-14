@@ -108,6 +108,8 @@ Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.
 
 ### second one
 
+---
+
 ## Core Tech Stack
  
 <div align="center">
@@ -120,12 +122,16 @@ Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.
 <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
 <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" />
  
+**Also:** HTML5, CSS3, ES6+, Redux Toolkit, shadcn/ui, Aceternity UI, Core Web Vitals, Google Lighthouse, SEO
+ 
 **Backend & DB**
  
 <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mongodb,redis&theme=dark&perline=12" alt="Backend & DB" />
  
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" />
+ 
+**Also:** RESTful APIs, MySQL, Database Indexing & Aggregation (MongoDB)
  
 **AI & Testing**
  
@@ -139,10 +145,22 @@ Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" />
 </p>
  
+**Also:** Cursor, Claude Code, GitHub Copilot, AI-Driven Prototyping, Prompt Engineering
+ 
+**Cloud & Deploy**
+ 
+<p>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+</p>
+ 
+<sub>AWS: basic level</sub>
+ 
+**Tools & Process:** Git, GitHub, Postman, Jest, Figma, Notion, Obsidian, Agile, Scrum, Fintech SaaS Frameworks
+ 
+**Fundamentals:** Web Application Security Basics, Data Structures & Algorithms, OOP, DBMS
+ 
 </div>
  
 ---
- 
-## Contact
- 
-Have a role or project in mind? Reach out via **[Email](mailto:sarkissarm@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/armanius)**.
